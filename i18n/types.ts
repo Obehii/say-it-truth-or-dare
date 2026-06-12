@@ -1,0 +1,73 @@
+export interface UIStrings {
+  // Splash
+  tagline: string;
+  start: string;
+  // Onboarding
+  intro1Body: string;
+  intro1Button: string;
+  intro2Body: string;
+  intro2Button: string;
+  // Categories
+  chooseCategory: string;
+  // Deck
+  swipeToContinue: string;
+  doneTitle: string;
+  doneSubtitle: string;
+  startOver: string;
+  pickDifferent: string;
+  // Settings
+  settings: string;
+  language: string;
+  appLanguage: string;
+  connect: string;
+  followTikTok: string;
+  reviewAppStore: string;
+  legal: string;
+  termsOfUse: string;
+  privacyPolicy: string;
+  contactUs: string;
+  app: string;
+  resetOnboarding: string;
+  resetOnboardingTitle: string;
+  resetOnboardingMessage: string;
+  cancel: string;
+  reset: string;
+  resetDone: string;
+  version: string;
+  selectLanguage: string;
+  // Free category labels
+  catWmlt: string;
+  catWyr: string;
+  catHotSeat: string;
+  catQuick: string;
+  catFlirty: string;
+  catIcebreakers: string;
+  catTalkingStage: string;
+  // Free category descriptions
+  descWmlt: string;
+  descWyr: string;
+  descHotSeat: string;
+  descQuick: string;
+  descFlirty: string;
+  descIcebreakers: string;
+  descTalkingStage: string;
+  // Premium pack labels
+  packRisky: string;
+  packWhatAreWe: string;
+  packExposeMe: string;
+  packLateNight: string;
+  packRealTalk: string;
+  packOverthinking: string;
+  packFallInLove: string;
+  // Premium pack subtitles
+  subRisky: string;
+  subWhatAreWe: string;
+  subExposeMe: string;
+  subLateNight: string;
+  subRealTalk: string;
+  subOverthinking: string;
+  subFallInLove: string;
+  // Notifications
+  notifications: string;
+  dailyQuestion: string;
+}

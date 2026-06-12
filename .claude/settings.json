@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/ibhagbosoriablessing/Downloads/say-it-app-9/android/app/src/main/res/drawable* -type f)"
+    ]
+  }
+}
